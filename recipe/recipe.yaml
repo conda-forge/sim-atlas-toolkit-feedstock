@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: sim-atlas-toolkit
-  version: "0.0.19"
+  version: "0.20.0"
   python_min: '3.11'
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/sim-atlas-toolkit//sim_atlas_toolkit-${{ version }}.tar.gz
-  sha256: bee18c8a28733f11cbd4d537b63fd38b113f75b0746b8dd784d8e355a672e6a5
+  sha256: 08dd898c1f69d2a46aef8de62c7de42de680a19ec2ee223acc11f2d9a230669b
 
 build:
   number: 0
